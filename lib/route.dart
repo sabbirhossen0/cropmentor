@@ -1,7 +1,10 @@
 import 'package:flutter/material.dart';
 import 'responsive.dart';
 import 'home.dart';
-
+import 'package:cropmentor/view/cropplaning/cphome.dart';
+import 'package:cropmentor/view/doctor/doctorhome.dart';
+import 'package:cropmentor/view/ecom/ecomhome.dart';
+import 'package:cropmentor/view/learn/learnhome.dart';
 
 class routing extends StatefulWidget {
   const routing({super.key});
@@ -23,6 +26,10 @@ class _HomeState extends State<routing> {
   // List of pages that correspond to each BottomNavigationBar item
   final List<Widget> _pages = [
     Mainhome(),
+    Learnhome(),
+    Ecomhome(),
+    Doctorhome(),
+    Cphome()
 
 
     // Home(),
@@ -238,7 +245,10 @@ class _HomeState extends State<routing> {
                                     // ),
                                     //
 
-                                    Text("Cropmentor"),
+                                    Text("Cropmentor",style:TextStyle(
+                                      color: Colors.white,
+                                      fontSize: 18
+                                    ),),
 
 
                                     Padding(
@@ -581,7 +591,7 @@ class _HomeState extends State<routing> {
                                   SizedBox(
                                     height: 100,
                                   ),
-                                  Text('© All Rights Reserved 2022 - 2025 | Peart Soft',style: TextStyle(
+                                  Text('© All Rights Reserved 2022 - 2025 | Crop Mentor',style: TextStyle(
                                       color: Colors.yellow
                                   ),),
                                 ],
@@ -589,90 +599,6 @@ class _HomeState extends State<routing> {
                             ),
                           ),
 
-                          // bottom header 02
-                          // SizedBox(height: 0),
-                          // Container(
-                          //   decoration: BoxDecoration(
-                          //       color: Colors.white10
-                          //   ),
-                          //   child: Column(
-                          //     children: [
-                          //       Row(
-                          //         children: [
-                          //           SizedBox(width: 30,),
-                          //           CircleAvatar(
-                          //             radius: 30,
-                          //             backgroundColor: Colors.blue, // Set any color you'd like here
-                          //             child: ClipOval(
-                          //               child: Image.asset(
-                          //                 'assets/facebook.jpeg',
-                          //                 fit: BoxFit.cover,
-                          //                 width: 100, // Match the diameter of CircleAvatar for a full fit
-                          //                 height: 100,
-                          //               ),
-                          //             ),
-                          //           ),
-                          //           SizedBox(width: 20,),
-                          //           CircleAvatar(
-                          //             radius: 30,
-                          //             backgroundColor: Colors.blue, // Set any color you'd like here
-                          //             child: ClipOval(
-                          //               child: Image.asset(
-                          //                 'assets/github.jpg',
-                          //                 fit: BoxFit.cover,
-                          //                 width: 100, // Match the diameter of CircleAvatar for a full fit
-                          //                 height: 100,
-                          //               ),
-                          //             ),
-                          //           ),
-                          //           SizedBox(width: 20,),
-                          //           CircleAvatar(
-                          //             radius: 30,
-                          //             backgroundColor: Colors.blue, // Set any color you'd like here
-                          //             child: ClipOval(
-                          //               child: Image.asset(
-                          //                 'assets/linkdine.jpeg',
-                          //                 fit: BoxFit.cover,
-                          //                 width: 100, // Match the diameter of CircleAvatar for a full fit
-                          //                 height: 100,
-                          //               ),
-                          //             ),
-                          //           ),
-                          //           SizedBox(width: 20,),
-                          //           CircleAvatar(
-                          //             radius: 30,
-                          //             backgroundColor: Colors.blue, // Set any color you'd like here
-                          //             child: ClipOval(
-                          //               child: Image.asset(
-                          //                 'assets/youtube.png',
-                          //                 fit: BoxFit.cover,
-                          //                 width: 100, // Match the diameter of CircleAvatar for a full fit
-                          //                 height: 100,
-                          //               ),
-                          //             ),
-                          //           ),
-                          //           Spacer(),
-                          //           if(Responsive.isDesktop(context))
-                          //             Padding(
-                          //               padding: const EdgeInsets.only(right: 20.0),
-                          //               child: Text('© All Rights Reserved 2022 - 2024 | Peart Soft',style: TextStyle(
-                          //                   color: Colors.yellow
-                          //               ),),
-                          //             )
-                          //         ],
-                          //       ),
-                          //       if(Responsive.isMobile(context))
-                          //         Center(
-                          //           child: Padding(
-                          //             padding: const EdgeInsets.only(right: 0.0,top: 10,bottom: 10),
-                          //             child: Text('© All Rights Reserved 2022 - 2024 \n Peart Soft',style: TextStyle(
-                          //                 color: Colors.yellow
-                          //             ),),
-                          //           ),
-                          //         )
-                          //     ],
-                          //   ),
-                          // )
                         ],
                       )),
                 ),
