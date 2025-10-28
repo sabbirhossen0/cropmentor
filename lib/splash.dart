@@ -31,9 +31,15 @@ class splash extends StatelessWidget {
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            Center(
-              child: Lottie.asset('assets/splash/cropmentorsplash.json', width:800, height: 800),
-            ),
+            // Center(
+            //   child: Lottie.asset('assets/splash/cropmentorsplash.json',
+            //
+            //       width:200, height: 200),
+            // ),
+
+            Image.asset("assets/logo/logo.png",width: 400,height: 400,)
+
+
           ],
         ),
       ),

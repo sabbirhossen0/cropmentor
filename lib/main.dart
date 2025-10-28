@@ -23,7 +23,7 @@ class _MyAppState extends State<MyApp> {
       getPages: [
 
         GetPage(name: '/', page: () => splash()),
-        GetPage(name: '/route', page: () => route()),
+        GetPage(name: '/route', page: () => routing()),
 
         // GetPage(name: '/home', page: () => Home()),
         // GetPage(name: '/privacy', page: () => Privacypolicy()),
