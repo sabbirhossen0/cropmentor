@@ -1,8 +1,7 @@
 import 'package:flutter/material.dart';
 import 'responsive.dart';
+import 'home.dart';
 
-
-import 'responsive.dart';
 
 class routing extends StatefulWidget {
   const routing({super.key});
@@ -23,6 +22,9 @@ class _HomeState extends State<routing> {
 
   // List of pages that correspond to each BottomNavigationBar item
   final List<Widget> _pages = [
+    Mainhome(),
+
+
     // Home(),
     // Services(),
     // Product(),
@@ -144,7 +146,7 @@ class _HomeState extends State<routing> {
                                     ),
                                   ],
                                 ),
-                                Text(' রোগ শনাক্তকরণ থেকে চাষ পরিকল্পনা পর্যন্ত',style: TextStyle(
+                                Text('রোগ শনাক্তকরণ থেকে চাষ পরিকল্পনা পর্যন্ত',style: TextStyle(
                                     color: Colors.greenAccent,
                                     fontSize: 9
                                 ),)
