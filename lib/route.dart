@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:get/get.dart';
+import 'package:get/get_core/src/get_main.dart';
 import 'responsive.dart';
 import 'home.dart';
 import 'package:cropmentor/view/cropplaning/cphome.dart';
@@ -297,9 +299,19 @@ class _HomeState extends State<routing> {
                             onHover:(_) => _onHover(true),
                             onExit: (event) => _onHover(false),
                             child: TextButton(onPressed: (){
-                              _onItemTapped(1);
+
+                              // Navigator.push(
+                              //   context,
+                              //   MaterialPageRoute(builder: (context) => Learnhome()),
+                              // );
+
+                              Get.toNamed('/krisibid');
+
+                              // _onItemTapped(1);
                               _jump0.jumpTo(0);
                             }, child:Text('কৃষিবিদ',style: TextStyle(
+
+
                               color: _selectedIndex ==1 ? Colors.green:Colors.white,
                               fontSize:20,
                               fontWeight: FontWeight.bold,
@@ -365,7 +377,7 @@ class _HomeState extends State<routing> {
                   ),
 
 
-
+// another page loading or navigation
                 Expanded(
                   child: SingleChildScrollView(
                       controller: _jump0,

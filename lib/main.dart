@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'splash.dart';
 import 'route.dart';
+import 'package:cropmentor/view/learn/learnhome.dart';
 
 void main() {
   runApp(const MyApp());
@@ -24,6 +25,7 @@ class _MyAppState extends State<MyApp> {
 
         GetPage(name: '/', page: () => splash()),
         GetPage(name: '/route', page: () => routing()),
+        GetPage(name: '/krisibid', page: () => Learnhome()),
 
         // GetPage(name: '/home', page: () => Home()),
         // GetPage(name: '/privacy', page: () => Privacypolicy()),
